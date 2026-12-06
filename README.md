@@ -130,7 +130,7 @@ Interested areas:
 
 
 ## Contact
-https://setpoint.info/
+
 LinkedIn: [linkedin.com/in/piobudzows](https://www.linkedin.com/in/piobudzows/)
 
 Portfolio: [setpoint.info](https://setpoint.info)
