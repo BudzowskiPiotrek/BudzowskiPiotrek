@@ -37,7 +37,7 @@ Málaga, Spain • Open to Junior .NET Backend opportunities
 Offline-first strength training ecosystem currently under active development.
 
 **Backend**
-- ASP.NET Core (.NET 8)
+- ASP.NET Core (.NET 10)
 - PostgreSQL
 - Docker
 - JWT Authentication
@@ -104,7 +104,7 @@ Main areas:
 
 ### Backend
 
-C# • .NET 8 • ASP.NET Core • Entity Framework Core • LINQ • JWT • PostgreSQL
+C# • .NET 10 • ASP.NET Core • Entity Framework Core • LINQ • JWT • PostgreSQL
 
 ### Frontend & Mobile
 
@@ -130,8 +130,10 @@ Interested areas:
 
 
 ## Contact
-
+https://setpoint.info/
 LinkedIn: [linkedin.com/in/piobudzows](https://www.linkedin.com/in/piobudzows/)
+
+Portfolio: [setpoint.info](https://setpoint.info)
 
 Email: piobudzows@gmail.com
 
