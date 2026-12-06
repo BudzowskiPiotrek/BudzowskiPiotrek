@@ -5,7 +5,7 @@ Backend Developer focused on <strong>.NET / C#</strong> building APIs, offline-f
 </p>
 
 <p align="center">
-Málaga, Spain • Open to Junior .NET Backend opportunities
+Málaga, Spain • Open to new opportunities
 </p>
 
 <p align="center">
@@ -83,24 +83,6 @@ Offline-first strength training ecosystem currently under active development.
 
 ---
 
-## Experience
-
-### Software Developer Intern — TDK Electronics
-
-Worked inside the **Applications Management** department contributing to internal production tooling and software solutions.
-
-Main areas:
-
-- ASP.NET Core API development
-- PostgreSQL modelling & migrations
-- Dockerized services
-- IIS deployment workflows
-- React / Next.js integrations
-- Internal tooling automation
-- Technical documentation & requirements meetings
-
----
-
 ## Tech Stack
 
 ### Backend
@@ -116,18 +98,6 @@ React • Next.js • Kotlin • Jetpack Compose • Room DB
 Docker • Linux • Ubuntu • SSH • IIS • Nginx
 
 ---
-
-## Current Goals
-
-Currently looking for my **first professional opportunity as a .NET Backend Developer** while continuing the development of SetPoint and expanding my backend engineering skills.
-
-Interested areas:
-
-- Backend Engineering (.NET)
-- APIs & distributed systems
-- Offline-first applications
-- Infrastructure & deployment
-- Product development
 
 
 ## Contact
