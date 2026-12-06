@@ -10,6 +10,7 @@ Málaga, Spain • Open to Junior .NET Backend opportunities
 
 <p align="center">
 <a href="https://www.linkedin.com/in/piobudzows">LinkedIn</a> •
+<a href="https://setpoint.info">Portfolio</a> •
 <a href="mailto:piobudzows@gmail.com">piobudzows@gmail.com</a>
 </p>
 
