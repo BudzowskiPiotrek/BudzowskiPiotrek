@@ -71,11 +71,11 @@ Offline-first strength training ecosystem currently under active development.
 
 📦 **Android APK (Latest Build):** [Download / Test APK](https://drive.google.com/drive/folders/1y8lGGNjtNEDrMcDB-6XX-VkJXaoLrcw8)
 
-🖥️ **Backend API (.NET 8):** [habityfit-api-dotnet](https://github.com/BudzowskiPiotrek/habityfit-api-dotnet)
+🖥️ **Backend API (.NET 10):** [habityfit-api-dotnet](https://github.com/BudzowskiPiotrek/habityfit-api-dotnet)
 
 📱 **Android App:** [habityfit-android-compose](https://github.com/BudzowskiPiotrek/habityfit-android-compose)
 
-🌐 **Portfolio:** [habityfit-web-nextjs](https://github.com/BudzowskiPiotrek/habityfit-web-nextjs)
+🌐 **Portfolio:** [habityfit-web-nextjs](https://github.com/BudzowskiPiotrek/portfolio-web-nextjs)
 </td>
 
 </tr>
